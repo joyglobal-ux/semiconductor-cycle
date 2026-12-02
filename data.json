@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:18:08+00:00",
+  "generatedAt": "2026-12-02T05:57:13+00:00",
   "indicators": [
     {
       "id": "kr_semi_exports",
@@ -843,27 +843,27 @@
     "liveCount": 5
   },
   "prelim": {
-    "asOf": "2026-11 · 1~10일",
+    "asOf": "2026-11 · 전체",
     "stage": "잠정",
-    "source": "관세청 순별 잠정",
+    "source": "관세청 월간",
     "sourceUrl": "https://www.customs.go.kr/kcs/na/ntt/selectNttList.do?bbsId=1362&mi=2891",
     "items": [
       {
         "label": "반도체 (전체·메모리 주도)",
-        "yoy": 331.2,
-        "mom": 0.0,
+        "yoy": 264.9,
+        "mom": 6.7,
         "hl": true
       },
       {
         "label": "컴퓨터주변기기 (AI서버 SSD 등)",
-        "yoy": 237.7,
-        "mom": 30.5,
+        "yoy": 410.3,
+        "mom": 0,
         "hl": true
       },
       {
-        "label": "반도체 제조장비 (수입·1~10일)",
-        "yoy": 36.4,
-        "mom": -0.3
+        "label": "반도체 제조장비 (수입·월간)",
+        "yoy": 54.4,
+        "mom": 0
       }
     ]
   },
@@ -873,18 +873,18 @@
       {
         "ticker": "000660.KS",
         "label": "SK하이닉스",
-        "r1m": -10.2,
-        "r3m": -18.0,
-        "r12m": 137.5,
-        "fromHigh": -54.7
+        "r1m": -10.0,
+        "r3m": -17.9,
+        "r12m": 137.8,
+        "fromHigh": -54.6
       },
       {
         "ticker": "005930.KS",
         "label": "삼성전자",
-        "r1m": -15.1,
-        "r3m": -21.0,
-        "r12m": 92.8,
-        "fromHigh": -45.4
+        "r1m": -14.8,
+        "r3m": -20.7,
+        "r12m": 93.6,
+        "fromHigh": -45.2
       },
       {
         "ticker": "MU",
@@ -897,13 +897,13 @@
       {
         "ticker": "SNDK",
         "label": "SanDisk",
-        "r1m": -34.7,
-        "r3m": -51.1,
-        "r12m": 257.3,
-        "fromHigh": -67.8
+        "r1m": -44.9,
+        "r3m": -51.9,
+        "r12m": 207.0,
+        "fromHigh": -67.7
       }
     ],
-    "rsSpread1m": -4.9,
+    "rsSpread1m": -4.8,
     "rsFlip": false,
     "note": "삼전 재진입 트리거 = ① 1M RS 역전(스프레드 양수) AND ② 삼전 신고가 돌파(거래량). 고점比로 ②를 가늠."
   },
