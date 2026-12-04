@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:24:03+00:00",
+  "generatedAt": "2026-12-04T10:57:48+00:00",
   "indicators": [
     {
       "id": "kr_semi_exports",
@@ -868,23 +868,23 @@
     ]
   },
   "stocks": {
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-04",
     "items": [
       {
         "ticker": "000660.KS",
         "label": "SK하이닉스",
-        "r1m": -10.6,
-        "r3m": -18.4,
-        "r12m": 136.4,
-        "fromHigh": -54.9
+        "r1m": -8.5,
+        "r3m": -22.4,
+        "r12m": 136.2,
+        "fromHigh": -56.2
       },
       {
         "ticker": "005930.KS",
         "label": "삼성전자",
-        "r1m": -14.6,
-        "r3m": -20.6,
-        "r12m": 93.9,
-        "fromHigh": -45.1
+        "r1m": -13.4,
+        "r3m": -24.8,
+        "r12m": 84.2,
+        "fromHigh": -47.0
       },
       {
         "ticker": "MU",
@@ -897,13 +897,13 @@
       {
         "ticker": "SNDK",
         "label": "SanDisk",
-        "r1m": -28.2,
-        "r3m": -48.0,
-        "r12m": 316.2,
-        "fromHigh": -65.4
+        "r1m": -44.9,
+        "r3m": -51.9,
+        "r12m": 207.0,
+        "fromHigh": -67.7
       }
     ],
-    "rsSpread1m": -4.0,
+    "rsSpread1m": -4.9,
     "rsFlip": false,
     "note": "삼전 재진입 트리거 = ① 1M RS 역전(스프레드 양수) AND ② 삼전 신고가 돌파(거래량). 고점比로 ②를 가늠."
   },
