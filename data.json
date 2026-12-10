@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:31:40+00:00",
+  "generatedAt": "2026-12-10T10:15:09+00:00",
   "indicators": [
     {
       "id": "kr_semi_exports",
@@ -542,7 +542,7 @@
       "source": "PHLX ^SOX · yfinance",
       "sourceUrl": "https://www.nasdaq.com/market-activity/index/sox",
       "status": "auto",
-      "value": -29.3,
+      "value": -26.9,
       "asOf": "2026-12",
       "dir": "down",
       "history": [
@@ -688,20 +688,20 @@
         },
         {
           "t": "2026-12",
-          "v": -29.26
+          "v": -26.93
         }
       ],
       "mom": {
         "phase": "침체",
         "tone": "neg",
-        "level": -29.3,
-        "mom": -11.1,
-        "slope3": -17.9,
+        "level": -26.9,
+        "mom": -8.8,
+        "slope3": -15.6,
         "peakValue": 87.8,
         "peakTime": "2026-06",
         "peakAgo": 6,
-        "fromPeak": -117.0,
-        "troughValue": -29.3,
+        "fromPeak": -114.7,
+        "troughValue": -26.9,
         "troughTime": "2026-12",
         "troughAgo": 0,
         "fromTrough": 0.0,
@@ -815,7 +815,7 @@
       },
       {
         "label": "SOX 지수 모멘텀",
-        "value": -29.3,
+        "value": -26.9,
         "unit": "3M",
         "phase": "침체",
         "tone": "neg",
@@ -868,42 +868,42 @@
     ]
   },
   "stocks": {
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "items": [
       {
         "ticker": "000660.KS",
         "label": "SK하이닉스",
-        "r1m": 10.3,
-        "r3m": -32.5,
-        "r12m": 121.8,
-        "fromHigh": -57.1
+        "r1m": 6.6,
+        "r3m": -30.2,
+        "r12m": 120.7,
+        "fromHigh": -55.7
       },
       {
         "ticker": "005930.KS",
         "label": "삼성전자",
-        "r1m": -4.2,
-        "r3m": -31.3,
-        "r12m": 72.2,
-        "fromHigh": -48.9
+        "r1m": -6.0,
+        "r3m": -29.3,
+        "r12m": 77.5,
+        "fromHigh": -47.5
       },
       {
         "ticker": "MU",
         "label": "Micron",
-        "r1m": -3.6,
-        "r3m": -33.5,
-        "r12m": 169.7,
-        "fromHigh": -45.2
+        "r1m": 0.8,
+        "r3m": -28.1,
+        "r12m": 193.1,
+        "fromHigh": -39.1
       },
       {
         "ticker": "SNDK",
         "label": "SanDisk",
-        "r1m": -14.2,
-        "r3m": -58.8,
-        "r12m": 217.9,
-        "fromHigh": -69.3
+        "r1m": -15.7,
+        "r3m": -57.6,
+        "r12m": 240.5,
+        "fromHigh": -68.0
       }
     ],
-    "rsSpread1m": -14.5,
+    "rsSpread1m": -12.6,
     "rsFlip": false,
     "note": "삼전 재진입 트리거 = ① 1M RS 역전(스프레드 양수) AND ② 삼전 신고가 돌파(거래량). 고점比로 ②를 가늠."
   },
