@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T09:29:58+00:00",
+  "generatedAt": "2026-12-16T09:44:08+00:00",
   "indicators": [
     {
       "id": "kr_semi_exports",
@@ -11,14 +11,10 @@
       "source": "한국은행 ECOS · 수출금액지수(반도체)",
       "sourceUrl": "https://ecos.bok.or.kr/",
       "status": "auto",
-      "value": 264.3,
-      "asOf": "2026-10",
+      "value": 270.5,
+      "asOf": "2026-11",
       "dir": "up",
       "history": [
-        {
-          "t": "2023-11",
-          "v": 12.07
-        },
         {
           "t": "2023-12",
           "v": 20.48
@@ -157,25 +153,29 @@
         },
         {
           "t": "2026-10",
-          "v": 264.26
+          "v": 264.25
+        },
+        {
+          "t": "2026-11",
+          "v": 270.52
         }
       ],
       "mom": {
-        "phase": "가속 둔화",
-        "tone": "warn",
-        "level": 264.3,
-        "mom": -3.8,
-        "slope3": 82.2,
-        "peakValue": 268.1,
-        "peakTime": "2026-09",
-        "peakAgo": 1,
-        "fromPeak": -3.8,
+        "phase": "가속",
+        "tone": "pos",
+        "level": 270.5,
+        "mom": 6.3,
+        "slope3": 57.1,
+        "peakValue": 270.5,
+        "peakTime": "2026-11",
+        "peakAgo": 0,
+        "fromPeak": 0.0,
         "troughValue": -4.0,
         "troughTime": "2025-02",
-        "troughAgo": 20,
-        "fromTrough": 268.3,
-        "peakIdx": 34,
-        "troughIdx": 15
+        "troughAgo": 21,
+        "fromTrough": 274.5,
+        "peakIdx": 35,
+        "troughIdx": 14
       }
     },
     {
@@ -188,14 +188,10 @@
       "source": "한국은행 ECOS · 수출물가지수(DRAM)",
       "sourceUrl": "https://ecos.bok.or.kr/",
       "status": "auto",
-      "value": 5.5,
-      "asOf": "2026-10",
-      "dir": "down",
+      "value": 2.0,
+      "asOf": "2026-11",
+      "dir": "up",
       "history": [
-        {
-          "t": "2023-11",
-          "v": -1.76
-        },
         {
           "t": "2023-12",
           "v": 1.4
@@ -335,24 +331,28 @@
         {
           "t": "2026-10",
           "v": 5.52
+        },
+        {
+          "t": "2026-11",
+          "v": 1.99
         }
       ],
       "mom": {
-        "phase": "둔화",
+        "phase": "가속 둔화",
         "tone": "warn",
-        "level": 5.5,
-        "mom": 6.7,
-        "slope3": -1.1,
+        "level": 2.0,
+        "mom": -3.5,
+        "slope3": 5.3,
         "peakValue": 31.6,
         "peakTime": "2026-01",
-        "peakAgo": 9,
-        "fromPeak": -26.1,
+        "peakAgo": 10,
+        "fromPeak": -29.6,
         "troughValue": -3.5,
         "troughTime": "2025-02",
-        "troughAgo": 20,
-        "fromTrough": 9.0,
-        "peakIdx": 26,
-        "troughIdx": 15
+        "troughAgo": 21,
+        "fromTrough": 5.5,
+        "peakIdx": 25,
+        "troughIdx": 14
       }
     },
     {
@@ -542,7 +542,7 @@
       "source": "PHLX ^SOX · yfinance",
       "sourceUrl": "https://www.nasdaq.com/market-activity/index/sox",
       "status": "auto",
-      "value": -27.4,
+      "value": -30.0,
       "asOf": "2026-12",
       "dir": "down",
       "history": [
@@ -688,20 +688,20 @@
         },
         {
           "t": "2026-12",
-          "v": -27.4
+          "v": -30.0
         }
       ],
       "mom": {
         "phase": "침체",
         "tone": "neg",
-        "level": -27.4,
-        "mom": -9.2,
-        "slope3": -16.0,
+        "level": -30.0,
+        "mom": -11.8,
+        "slope3": -18.6,
         "peakValue": 87.8,
         "peakTime": "2026-06",
         "peakAgo": 6,
-        "fromPeak": -115.2,
-        "troughValue": -27.4,
+        "fromPeak": -117.8,
+        "troughValue": -30.0,
         "troughTime": "2026-12",
         "troughAgo": 0,
         "fromTrough": 0.0,
@@ -787,21 +787,21 @@
     "regime": "확장 · 둔화 조짐",
     "regimeEn": "Expansion, cooling",
     "tone": "warn",
-    "headline": "성장지표 5개 중 라이브 4개 — 4개 플러스 · 2개 가속 → 확장 · 둔화 조짐.  ⚠ 꺾임 감시: 한국 반도체 수출(가속 둔화), DRAM 수출물가(둔화).",
+    "headline": "성장지표 5개 중 라이브 4개 — 4개 플러스 · 3개 가속 → 확장 · 둔화 조짐.  ⚠ 꺾임 감시: DRAM 수출물가(가속 둔화).",
     "bullets": [
       {
         "label": "한국 반도체 수출",
-        "value": 264.3,
+        "value": 270.5,
         "unit": "YoY",
-        "phase": "가속 둔화",
-        "tone": "warn",
+        "phase": "가속",
+        "tone": "pos",
         "group": "growth"
       },
       {
         "label": "DRAM 수출물가",
-        "value": 5.5,
+        "value": 2.0,
         "unit": "MoM",
-        "phase": "둔화",
+        "phase": "가속 둔화",
         "tone": "warn",
         "group": "growth"
       },
@@ -815,7 +815,7 @@
       },
       {
         "label": "SOX 지수 모멘텀",
-        "value": -27.4,
+        "value": -30.0,
         "unit": "3M",
         "phase": "침체",
         "tone": "neg",
@@ -833,9 +833,9 @@
     "growthTotal": 5,
     "growthLive": 4,
     "growthPositive": 4,
-    "growthRising": 2,
+    "growthRising": 3,
     "marketLive": 1,
-    "coolingCount": 2,
+    "coolingCount": 1,
     "pendingCount": 1,
     "pendingNames": [
       "DRAM 고정거래가"
@@ -868,42 +868,42 @@
     ]
   },
   "stocks": {
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-16",
     "items": [
       {
         "ticker": "000660.KS",
         "label": "SK하이닉스",
-        "r1m": -7.0,
-        "r3m": -34.5,
-        "r12m": 110.7,
-        "fromHigh": -59.3
+        "r1m": 7.0,
+        "r3m": -31.8,
+        "r12m": 126.7,
+        "fromHigh": -58.9
       },
       {
         "ticker": "005930.KS",
         "label": "삼성전자",
-        "r1m": -14.6,
-        "r3m": -31.0,
-        "r12m": 68.1,
-        "fromHigh": -50.6
+        "r1m": -11.6,
+        "r3m": -30.2,
+        "r12m": 73.6,
+        "fromHigh": -51.1
       },
       {
         "ticker": "MU",
         "label": "Micron",
-        "r1m": -6.7,
-        "r3m": -22.4,
-        "r12m": 193.1,
-        "fromHigh": -37.6
+        "r1m": -5.0,
+        "r3m": -19.9,
+        "r12m": 207.1,
+        "fromHigh": -39.0
       },
       {
         "ticker": "SNDK",
         "label": "SanDisk",
-        "r1m": -30.0,
-        "r3m": -58.1,
-        "r12m": 183.4,
-        "fromHigh": -70.7
+        "r1m": -22.1,
+        "r3m": -55.6,
+        "r12m": 234.5,
+        "fromHigh": -70.5
       }
     ],
-    "rsSpread1m": -7.6,
+    "rsSpread1m": -18.6,
     "rsFlip": false,
     "note": "삼전 재진입 트리거 = ① 1M RS 역전(스프레드 양수) AND ② 삼전 신고가 돌파(거래량). 고점比로 ②를 가늠."
   },
