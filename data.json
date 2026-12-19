@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:17:49+00:00",
+  "generatedAt": "2026-12-19T01:04:19+00:00",
   "indicators": [
     {
       "id": "kr_semi_exports",
@@ -364,173 +364,12 @@
       "role": "공급 측 보조",
       "source": "FRED · IPG3344S",
       "sourceUrl": "https://fred.stlouisfed.org/series/IPG3344S",
-      "status": "auto",
-      "value": 13.7,
-      "asOf": "2026-11",
-      "dir": "up",
-      "history": [
-        {
-          "t": "2023-12",
-          "v": 7.16
-        },
-        {
-          "t": "2024-01",
-          "v": 8.71
-        },
-        {
-          "t": "2024-02",
-          "v": 7.93
-        },
-        {
-          "t": "2024-03",
-          "v": 6.64
-        },
-        {
-          "t": "2024-04",
-          "v": 9.8
-        },
-        {
-          "t": "2024-05",
-          "v": 7.24
-        },
-        {
-          "t": "2024-06",
-          "v": 7.79
-        },
-        {
-          "t": "2024-07",
-          "v": 3.26
-        },
-        {
-          "t": "2024-08",
-          "v": 7.48
-        },
-        {
-          "t": "2024-09",
-          "v": 3.93
-        },
-        {
-          "t": "2024-10",
-          "v": 5.15
-        },
-        {
-          "t": "2024-11",
-          "v": 4.55
-        },
-        {
-          "t": "2024-12",
-          "v": 3.71
-        },
-        {
-          "t": "2025-01",
-          "v": 9.48
-        },
-        {
-          "t": "2025-02",
-          "v": 10.57
-        },
-        {
-          "t": "2025-03",
-          "v": 8.51
-        },
-        {
-          "t": "2025-04",
-          "v": 5.34
-        },
-        {
-          "t": "2025-05",
-          "v": 6.7
-        },
-        {
-          "t": "2025-06",
-          "v": 3.15
-        },
-        {
-          "t": "2025-07",
-          "v": 10.64
-        },
-        {
-          "t": "2025-08",
-          "v": 5.61
-        },
-        {
-          "t": "2025-09",
-          "v": 7.16
-        },
-        {
-          "t": "2025-10",
-          "v": 7.68
-        },
-        {
-          "t": "2025-11",
-          "v": 8.48
-        },
-        {
-          "t": "2025-12",
-          "v": 9.01
-        },
-        {
-          "t": "2026-01",
-          "v": 6.96
-        },
-        {
-          "t": "2026-02",
-          "v": 4.81
-        },
-        {
-          "t": "2026-03",
-          "v": 4.19
-        },
-        {
-          "t": "2026-04",
-          "v": 3.58
-        },
-        {
-          "t": "2026-05",
-          "v": 7.78
-        },
-        {
-          "t": "2026-06",
-          "v": 12.38
-        },
-        {
-          "t": "2026-07",
-          "v": 8.38
-        },
-        {
-          "t": "2026-08",
-          "v": 10.8
-        },
-        {
-          "t": "2026-09",
-          "v": 14.18
-        },
-        {
-          "t": "2026-10",
-          "v": 13.3
-        },
-        {
-          "t": "2026-11",
-          "v": 13.67
-        }
-      ],
-      "mom": {
-        "phase": "가속",
-        "tone": "pos",
-        "level": 13.7,
-        "mom": 0.4,
-        "slope3": 2.9,
-        "peakValue": 14.2,
-        "peakTime": "2026-09",
-        "peakAgo": 2,
-        "fromPeak": -0.5,
-        "troughValue": 3.1,
-        "troughTime": "2025-06",
-        "troughAgo": 17,
-        "fromTrough": 10.5,
-        "peakIdx": 33,
-        "troughIdx": 18
-      }
+      "status": "error",
+      "value": null,
+      "asOf": null,
+      "dir": "flat",
+      "history": [],
+      "mom": null
     },
     {
       "id": "sox_momentum",
@@ -542,7 +381,7 @@
       "source": "PHLX ^SOX · yfinance",
       "sourceUrl": "https://www.nasdaq.com/market-activity/index/sox",
       "status": "auto",
-      "value": -19.4,
+      "value": -19.3,
       "asOf": "2026-12",
       "dir": "down",
       "history": [
@@ -688,20 +527,20 @@
         },
         {
           "t": "2026-12",
-          "v": -19.39
+          "v": -19.28
         }
       ],
       "mom": {
         "phase": "침체",
         "tone": "neg",
-        "level": -19.4,
-        "mom": -1.2,
-        "slope3": -8.0,
+        "level": -19.3,
+        "mom": -1.1,
+        "slope3": -7.9,
         "peakValue": 87.8,
         "peakTime": "2026-06",
         "peakAgo": 6,
-        "fromPeak": -107.1,
-        "troughValue": -19.4,
+        "fromPeak": -107.0,
+        "troughValue": -19.3,
         "troughTime": "2026-12",
         "troughAgo": 0,
         "fromTrough": 0.0,
@@ -787,7 +626,7 @@
     "regime": "확장 · 둔화 조짐",
     "regimeEn": "Expansion, cooling",
     "tone": "warn",
-    "headline": "성장지표 5개 중 라이브 4개 — 4개 플러스 · 3개 가속 → 확장 · 둔화 조짐.  ⚠ 꺾임 감시: DRAM 수출물가(가속 둔화).",
+    "headline": "성장지표 5개 중 라이브 3개 — 3개 플러스 · 2개 가속 → 확장 · 둔화 조짐.  ⚠ 꺾임 감시: DRAM 수출물가(가속 둔화).",
     "bullets": [
       {
         "label": "한국 반도체 수출",
@@ -806,16 +645,8 @@
         "group": "growth"
       },
       {
-        "label": "美 반도체 생산",
-        "value": 13.7,
-        "unit": "YoY",
-        "phase": "가속",
-        "tone": "pos",
-        "group": "growth"
-      },
-      {
         "label": "SOX 지수 모멘텀",
-        "value": -19.4,
+        "value": -19.3,
         "unit": "3M",
         "phase": "침체",
         "tone": "neg",
@@ -831,16 +662,17 @@
       }
     ],
     "growthTotal": 5,
-    "growthLive": 4,
-    "growthPositive": 4,
-    "growthRising": 3,
+    "growthLive": 3,
+    "growthPositive": 3,
+    "growthRising": 2,
     "marketLive": 1,
     "coolingCount": 1,
-    "pendingCount": 1,
+    "pendingCount": 2,
     "pendingNames": [
+      "美 반도체 생산",
       "DRAM 고정거래가"
     ],
-    "liveCount": 5
+    "liveCount": 4
   },
   "prelim": {
     "asOf": "2026-12 · 1~10일",
@@ -873,37 +705,37 @@
       {
         "ticker": "000660.KS",
         "label": "SK하이닉스",
-        "r1m": 12.5,
-        "r3m": -30.7,
-        "r12m": 133.6,
-        "fromHigh": -55.9
+        "r1m": 9.2,
+        "r3m": -32.8,
+        "r12m": 126.7,
+        "fromHigh": -57.2
       },
       {
         "ticker": "005930.KS",
         "label": "삼성전자",
-        "r1m": -7.2,
-        "r3m": -29.6,
-        "r12m": 72.1,
-        "fromHigh": -49.3
+        "r1m": -8.5,
+        "r3m": -30.6,
+        "r12m": 69.7,
+        "fromHigh": -50.0
       },
       {
         "ticker": "MU",
         "label": "Micron",
-        "r1m": 11.5,
-        "r3m": -13.5,
-        "r12m": 245.2,
-        "fromHigh": -33.9
+        "r1m": 20.7,
+        "r3m": -12.0,
+        "r12m": 281.7,
+        "fromHigh": -29.1
       },
       {
         "ticker": "SNDK",
         "label": "SanDisk",
-        "r1m": -9.0,
-        "r3m": -51.6,
-        "r12m": 251.7,
-        "fromHigh": -68.5
+        "r1m": -3.1,
+        "r3m": -52.2,
+        "r12m": 273.4,
+        "fromHigh": -66.9
       }
     ],
-    "rsSpread1m": -19.7,
+    "rsSpread1m": -17.7,
     "rsFlip": false,
     "note": "삼전 재진입 트리거 = ① 1M RS 역전(스프레드 양수) AND ② 삼전 신고가 돌파(거래량). 고점比로 ②를 가늠."
   },
