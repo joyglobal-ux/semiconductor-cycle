@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:17:29+00:00",
+  "generatedAt": "2027-01-02T01:12:08+00:00",
   "indicators": [
     {
       "id": "kr_semi_exports",
@@ -843,27 +843,27 @@
     "liveCount": 5
   },
   "prelim": {
-    "asOf": "2026-12 · 1~20일",
+    "asOf": "2026-12 · 전체",
     "stage": "잠정",
-    "source": "관세청 순별 잠정",
+    "source": "관세청 월간",
     "sourceUrl": "https://www.customs.go.kr/kcs/na/ntt/selectNttList.do?bbsId=1362&mi=2891",
     "items": [
       {
         "label": "반도체 (전체·메모리 주도)",
-        "yoy": 237.3,
-        "mom": 5.4,
+        "yoy": 258.5,
+        "mom": 13.3,
         "hl": true
       },
       {
         "label": "컴퓨터주변기기 (AI서버 SSD 등)",
-        "yoy": 382.2,
-        "mom": 63.5,
+        "yoy": 421.9,
+        "mom": 43.4,
         "hl": true
       },
       {
-        "label": "반도체 제조장비 (수입·1~20일)",
-        "yoy": 19.7,
-        "mom": -5.4
+        "label": "반도체 제조장비 (수입·월간)",
+        "yoy": 50.7,
+        "mom": 14.5
       }
     ]
   },
